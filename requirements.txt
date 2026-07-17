@@ -1,0 +1,7 @@
+Flask>=3.0
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+pubchempy>=1.0.4
+py7zr>=0.20      # reads the compressed databases.7z on first run
+gunicorn>=21.2
